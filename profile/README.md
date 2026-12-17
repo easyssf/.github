@@ -19,6 +19,7 @@ One library, one behaviour, on the JVM, .NET, Go and Rust.
 | [easyssf-go](https://github.com/easyssf/easyssf-go) | Go module |
 | [easyssf-rust](https://github.com/easyssf/easyssf-rust) | Rust crates |
 | [easyssf-python](https://github.com/easyssf/easyssf-python) | Python module |
+| [easyssf-ruby](https://github.com/easyssf/easyssf-ruby) | Ruby module |
 | [website](https://github.com/easyssf/website) | [easyssf.org](https://easyssf.org): getting started guides, use cases, specifications and the tools page |
 
 Each repository ships example applications for the common use cases, rejecting revoked access tokens, ending the
